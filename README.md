@@ -1,12 +1,14 @@
-# XKik [![Build Status](https://travis-ci.org/xkik-dev/XKik.svg?branch=master)](https://travis-ci.org/xkik-dev/XKik)
+# XKik (historical fork)
+
+> Historical fork of [motatoes/XKik](https://github.com/motatoes/XKik), from the original XKik project. Retained for reference; current compatibility and build status have not been verified. See [XKik](https://github.com/alroy214/XKik) for the selected portfolio entry.
 Tweaks for Kik using Xposed framework
 
 
-Stable: Currently Compatible with <b>KIK 11.33.0.18125</b> (latest)
+Historical stable target: Kik 11.33.0.18125
 
-Beta: Currently Compatible with <b>KIK 11.22.1.1600</b> (old)
+Historical beta target: Kik 11.22.1.1600
 
-Current tweaks available:
+Original feature list:
 
 Accounts
 * **BETA** Multiple account manager
