@@ -39,7 +39,7 @@ Technical
 
 Smileys
 * Add someone's smiley by tapping it in chat
-* Add smiley by ID (See <a href="https://github.com/xkik-dev/XKik/wiki/Smileys">here</a> for more about that)
+* Add smiley by ID
 * Smiley manager for added smileys
 
 <br>
